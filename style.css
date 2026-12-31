@@ -1,1 +1,15 @@
 
+body {
+    background-color: black;
+    place-items: center;
+}
+
+.bookcover {
+    background-position: center;
+    background-color: #3B270C; /*next colour #4B382A or #402F1D (darker)*/
+    width: 400px;
+    height: 550px;
+    border-radius: 3px 10px 10px 3px;
+    place-items: center;
+    
+};
