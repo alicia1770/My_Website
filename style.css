@@ -1,15 +1,147 @@
-
 body {
     background-color: black;
+    display: grid;
     place-items: center;
+    min-height: 100vh;
+    margin: 0;
 }
 
+/*BOOK COVER--------------------------------------------------------------------------------*/
 .bookcover {
     background-position: center;
-    background-color: #3B270C; /*next colour #4B382A or #402F1D (darker)*/
-    width: 400px;
-    height: 550px;
+    background-color: #594536; /*blue accent light: rgb(137, 188, 188)     blue accent lighter: #A5BBd0*/
+    width: 500px;
+    height: 650px;
     border-radius: 3px 10px 10px 3px;
     place-items: center;
-    
-};
+    position: relative;
+    overflow: hidden;
+}
+
+/*Alicia Yang*/
+
+.covertitle {
+    font-size: 38px;
+    font-family: "Eagle Lake", serif;
+    font-style: bold;
+    position: absolute;
+    top: 25%;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    transform: translateY(-50%);
+    text-align: center;
+    z-index: 2; /*Moves to the front*/
+}
+
+.cover-letter {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    padding-bottom: 0.08em;
+    width: 0.92em;
+    height: 1.25em;
+    margin: 0 1px;
+    color: #5d8eb6;
+    background: #f7f4eb;
+    border-radius: 2px 5px 3px 4px;
+    box-shadow: 2px 3px 3px rgba(35, 25, 18, 0.28);
+    transform: rotate(-3deg);
+}
+
+.cover-letter:nth-child(2),
+.cover-letter:nth-child(5),
+.cover-letter:nth-child(8),
+.cover-letter:nth-child(10) {
+    color: #A5BBd0;
+    background: #fffdf7;
+    transform: rotate(3deg);
+}
+
+.cover-letter:nth-child(3),
+.cover-letter:nth-child(6),
+.cover-letter:nth-child(9),
+.cover-letter:nth-child(11) {
+    color: #3f739f;
+    background: #eef2ea;
+    transform: rotate(-5deg);
+}
+
+.cover-space {
+    width: 0.15em;
+    background: transparent;
+    box-shadow: none;
+    clip-path: none;
+}
+
+/*Front page decorations*/
+
+.coverdecor1 {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 400px;
+    height: relative;
+    z-index: 3;
+}
+
+.coverdecor2 {
+    position: absolute;
+    width: 300px;
+    height: relative;
+
+}
+
+.coverdecor3 {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 350px;
+    height: relative;
+    transform: rotate(180deg);
+}
+
+.coverdecor4 {
+    position: absolute;
+    width: 180px;
+    height: relative;
+    top: 225px; /*HOW TO MOVE WHERE THE THING IS🍕🍣: __ pixels from the top (or bottom, left right)*/
+    transform: rotate(-20deg);
+    left: -15px;
+}
+
+.coverdecor5 {
+    position: absolute;
+    width: 150px;
+    height: relative;
+    right: 20px;
+    bottom: 150px;
+    z-index: 3;
+}
+
+.coverphotoframe {
+    position: absolute;
+    width: 220px;
+    height: relative;
+    right: 120px;
+    bottom: 60px;
+    transform: rotate(10deg);
+}
+
+.coverdecor6 {
+    position: absolute;
+    width: 80px;
+    height: relative;
+    right: 30px;
+    top: 40px;
+    transform: rotate(-20deg);
+}
+
+.coverdecor7 {
+    position: absolute;
+    width: 50px;
+    height: relative;
+    right: 110px;
+    top: 15px;
+    transform: rotate(15deg);
+}
